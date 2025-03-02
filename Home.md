@@ -68,19 +68,7 @@ Automation reduces manual effort and ensures that stakeholders always have acces
 
 #** Challenges & Solutions**
 ## Despite its powerful features, Power BI storytelling comes with challenges:
-<html>
-<body>
-<!--StartFragment-->
-Challenge | Solution
--- | --
-Performance issues with large datasets | Optimized data modeling and filtering
-Difficulty in designing effective dashboards | Following UI/UX best practices for visualization
-Handling real-time data updates | Implementing scheduled refresh and direct query connections
-Ensuring data security | Applying row-level security and user roles
-
-<p data-start="6673" data-end="6782">By <strong data-start="6676" data-end="6707">addressing these challenges</strong>, businesses can <strong data-start="6724" data-end="6762">fully utilize Power BI’s potential</strong> for storytelling.</p><!--EndFragment-->
-</body>
-</html>
+Despite its powerful features, Power BI storytelling comes with several challenges. Performance issues with large datasets can impact efficiency, but this can be addressed through optimized data modeling and filtering techniques. Designing effective dashboards may also be challenging; however, following UI/UX best practices for visualization ensures clarity and user engagement. Handling real-time data updates requires implementing scheduled refresh and direct query connections to keep reports up-to-date. Additionally, ensuring data security is crucial, which can be achieved by applying row-level security and defining user roles to control access. By addressing these challenges with the right solutions, businesses can maximize the potential of Power BI storytelling.
 
 
 # **Conclusion**
